@@ -35,23 +35,12 @@ Before beginning this lab, ensure you have:
 
 ### **Setup Instructions**
 
-1. Create a new folder:
-
-   ```bash
-   mkdir lab7_responsive_landing
-   cd lab7_responsive_landing
-   ```
-
+1. Create a new folder called lab7_responsive_landing and enter it
 2. Create the starter files:
 
    * `index.html`
    * `styles.css`
-
-3. Open the folder in VS Code:
-
-   ```bash
-   code .
-   ```
+3. Open the folder in VS Code
 
 4. Open `index.html` in a browser and keep DevTools open.
 
@@ -161,7 +150,7 @@ Adjust:
 * Navigation → stacked or hamburger placeholder
 * Hero section → single column
 * Features → one or two columns
-* Typography scaling → use `clamp()` or smaller `font-size`
+* Typography scaling → use smaller `font-size`
 
 **Tasks**:
 
@@ -198,7 +187,7 @@ Common improvements include:
 * Adjust line heights and font scaling
 * Improve spacing rhythm using consistent scale
 * Reduce unnecessary fixed widths
-* Use fluid units: `rem`, `%`, `minmax()`, `clamp()`
+* Use fluid units: `rem`, `%`
 * Improve color contrast or hover states
 
 ---
@@ -226,7 +215,7 @@ Answer these at the bottom of your README or in comments:
 ## **Common Issues and Troubleshooting**
 
 **Issue: Layout breaks at intermediate widths**
-Solution: Use fluid units like `max-width`, `auto`, `%`, `minmax()`.
+Solution: Use fluid units like `max-width`, `auto`, `%`
 
 **Issue: Images overflow on mobile**
 Solution: Add:
